@@ -56,7 +56,9 @@ import java.util.Properties;
 import java.util.concurrent.Future;
 import java.util.stream.Collectors;
 
-/** Internal flink kafka producer. */
+/** Internal flink kafka producer. 封装了kafka的producer客户端 */
+
+
 @PublicEvolving
 public class FlinkKafkaInternalProducer<K, V> implements Producer<K, V> {
     private static final Logger LOG = LoggerFactory.getLogger(FlinkKafkaInternalProducer.class);
